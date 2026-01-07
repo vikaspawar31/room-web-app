@@ -13,7 +13,7 @@ import lombok.Setter;
 import java.util.UUID;
 
 @Entity
-@Table(name="ROOMS")
+@Table(name = "ROOMS")
 @Getter
 @Setter
 public class RoomEntity {
